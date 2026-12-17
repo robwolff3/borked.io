@@ -1,10 +1,36 @@
----
-layout: default
-title: "404: Page not found"
-permalink: 404.html
----
-
-<div class="page">
-  <h1 class="page-title">404: Page not found</h1>
-  <p class="lead">Sorry, we've misplaced that URL or it's pointing to something that doesn't exist. <a href="{{ site.baseurl }}">Head back home</a> to try finding it again.</p>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Page not found · borked.io</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<style>
+:root { --bg:#f6f7f9; --surface:#fff; --border:#e1e4e8; --text:#1b1f24; --muted:#57606a; --link:#0a58ca; --warn:#9a6700; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; }
+.wrap { max-width:760px; margin:0 auto; padding:2.5rem 1.25rem; }
+.card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:1.25rem 1.25rem 1.1rem; }
+.status { display:inline-flex; align-items:center; gap:.45rem; color:var(--warn); font-weight:600; margin:0 0 .5rem; }
+h1 { font-size:1.4rem; margin:0 0 .4rem; }
+p { margin:.25rem 0; }
+.muted { color:var(--muted); }
+a { color:var(--link); text-underline-offset:2px; }
+a:focus-visible { outline:2px solid var(--link); outline-offset:2px; border-radius:3px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="card">
+    <p class="status"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 1.2l7.1 12.6H.9z" fill="currentColor"/><path d="M8 5.6v3.9" style="stroke:var(--surface)" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="11.7" r="1" style="fill:var(--surface)"/></svg><span>404: Not Found</span></p>
+    <h1>This Page Doesn’t Exist</h1>
+    <p class="muted">The link may be old or mistyped.</p>
+    <p><a href="/">Go to the Status Page</a></p>
+  </div>
+</main>
+</body>
+</html>
