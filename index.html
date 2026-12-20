@@ -11,8 +11,8 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://borked.io/">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#e9edf2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#cdebd7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12301f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -60,6 +60,7 @@
 <style>
 :root {
   --bg: #e9edf2;
+  --tint: #cdebd7;
   --surface: #ffffff;
   --border: #d3d9e0;
   --text: #1b1f24;
@@ -79,6 +80,7 @@
 @media screen and (prefers-color-scheme: dark) {
   :root {
     --bg: #0d1117;
+    --tint: #12301f;
     --surface: #161b22;
     --border: #30363d;
     --text: #e6edf3;
@@ -97,7 +99,7 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  background: var(--bg);
+  background: var(--bg) linear-gradient(var(--tint), var(--bg)) no-repeat 0 0 / 100% 26rem;
   color: var(--text);
   font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
@@ -181,8 +183,13 @@ section + section { margin-top: 2.5rem; }
 
 @media (max-width: 520px) {
   .wrap { padding-top: 1.5rem; }
-  .profile { flex-direction: column; align-items: flex-start; gap: .9rem; }
-  .photo { width: 128px; height: 128px; }
+  /* Photo beside name and tagline; interests and links go full width below. */
+  .profile { display: grid; grid-template-columns: auto 1fr; gap: 0 1rem; }
+  .profile > div { display: contents; }
+  .photo { width: 104px; height: 104px; grid-row: 1 / 3; }
+  .profile h1 { align-self: end; }
+  .tagline { align-self: start; font-size: 1rem; }
+  .personal, .links { grid-column: 1 / -1; }
   .components li, .incident-head { flex-direction: column; align-items: flex-start; }
   .status { text-align: left; }
   .updates.kv li { grid-template-columns: 1fr; }
