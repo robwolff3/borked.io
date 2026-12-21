@@ -191,10 +191,7 @@ section + section { margin-top: 2.5rem; }
 .updates { list-style: none; margin: .75rem 0 0; padding: 0; }
 .updates li { padding: .6rem 0; border-top: 1px solid var(--border); }
 .updates p { margin: 0; }
-.updates.kv li { display: grid; gap: .15rem .75rem; }
 .updates time, .updates .when { display: block; margin-top: .1rem; color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
-.updates.kv li { grid-template-columns: 7.5rem 1fr; }
-.updates .key { font-weight: 600; }
 .incident-links { margin: .6rem 0 0; padding-top: .6rem; border-top: 1px solid var(--border); font-size: .93rem; }
 .incident-links .sep { color: var(--muted); margin: 0 .5rem; }
 .updates b { font-weight: 600; }
@@ -210,7 +207,6 @@ section + section { margin-top: 2.5rem; }
   .where, .personal, .links { grid-column: 1 / -1; }
   .components li, .incident-head { flex-direction: column; align-items: flex-start; }
   .status { text-align: left; }
-  .updates.kv li { grid-template-columns: 1fr; }
 }
 @media print {
   body { background: #fff; color: #000; }
@@ -243,7 +239,7 @@ section + section { margin-top: 2.5rem; }
           <li>Track cycling (Mad Track Arena, Detroit)</li>
           <li>Criterium racing (2026 Michigan state champion)</li>
           <li>Ultra-endurance rides</li>
-          <li>Bouldering</li>
+          <li>Bouldering (rock climbing)</li>
           <li>Single-track dirt biking</li>
           <li>Building things</li>
         </ul>
@@ -340,10 +336,11 @@ section + section { margin-top: 2.5rem; }
           <h3 id="inc-3">Storage Capacity Exceeded</h3>
           <span class="status s-info"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-info"/></svg><span class="label">Workaround in Place</span></span>
         </div>
-        <ul class="updates kv">
-          <li><span class="key">Root Cause</span><span>One more bike.</span></li>
-          <li><span class="key">Workaround</span><span>Don’t tell finance.</span></li>
-        </ul>
+        <ol class="updates">
+          <li><p><b>Investigating</b> - Garage at capacity.</p><time datetime="09:12">09:12</time></li>
+          <li><p><b>Identified</b> - Root cause: one more bike.</p><time datetime="09:14">09:14</time></li>
+          <li><p><b>Workaround</b> - Don’t tell finance.</p><time datetime="09:15">09:15</time></li>
+        </ol>
       </article>
     </section>
   </main>
