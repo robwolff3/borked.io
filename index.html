@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-3AFOtQmk7EAItcOhHB7RXLsyEu27Eo9XnqTjxW2I8/8='; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Rob Wolff · Identity and Cloud Security</title>
-<meta name="description" content="Rob Wolff: identity and cloud security. Current status, components, and past incidents.">
+<title>Rob Wolff · Identity and Cloud Security · Ann Arbor, MI</title>
+<meta name="description" content="Rob Wolff: identity and cloud security in Ann Arbor, Michigan. Track and criterium racer for Ann Arbor Velo Club (AAVC) and 2026 Michigan State Criterium Champion.">
 <meta name="author" content="Rob Wolff">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://borked.io/">
@@ -19,7 +19,7 @@
 
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="borked.io">
-<meta property="og:title" content="Rob Wolff · Identity and Cloud Security">
+<meta property="og:title" content="Rob Wolff · Identity and Cloud Security · Ann Arbor, MI">
 <meta property="og:description" content="Identity and cloud security. All Systems Operational.">
 <meta property="og:url" content="https://borked.io/">
 <meta property="og:image" content="https://borked.io/og-image.png">
@@ -30,7 +30,7 @@
 <meta property="profile:first_name" content="Rob">
 <meta property="profile:last_name" content="Wolff">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rob Wolff · Identity and Cloud Security">
+<meta name="twitter:title" content="Rob Wolff · Identity and Cloud Security · Ann Arbor, MI">
 <meta name="twitter:description" content="Identity and cloud security. All Systems Operational.">
 <meta name="twitter:image" content="https://borked.io/og-image.png">
 <meta name="twitter:image:alt" content="borked.io: All Systems Operational">
@@ -40,18 +40,33 @@
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   "url": "https://borked.io/",
-  "name": "Rob Wolff · Identity and Cloud Security",
+  "name": "Rob Wolff · Identity and Cloud Security · Ann Arbor, MI",
   "mainEntity": {
     "@type": "Person",
     "name": "Rob Wolff",
     "url": "https://borked.io/",
     "image": "https://borked.io/assets/photo.jpg",
     "email": "mailto:rob@borked.io",
-    "description": "Identity and cloud security.",
-    "knowsAbout": ["Identity security", "Cloud security", "Least privilege", "Infrastructure"],
+    "description": "Identity and cloud security in Ann Arbor, Michigan. Track and criterium racer for Ann Arbor Velo Club (AAVC).",
+    "homeLocation": {
+      "@type": "Place",
+      "name": "Ann Arbor, Michigan",
+      "address": {"@type": "PostalAddress", "addressLocality": "Ann Arbor", "addressRegion": "MI", "addressCountry": "US"}
+    },
+    "memberOf": {
+      "@type": "SportsTeam",
+      "name": "Ann Arbor Velo Club (AAVC)",
+      "sport": "Cycling",
+      "url": "https://annarborveloclub.org/"
+    },
+    "award": "2026 Michigan State Criterium Champion (DeBaets-DeVos Pro-Am Memorial Bicycle Race, August 30, 2026)",
+    "knowsAbout": ["Identity security", "Identity and access management (IAM)", "Cloud security", "Least privilege", "Infrastructure", "Track cycling", "Criterium racing"],
     "sameAs": [
       "https://www.linkedin.com/in/rob-wolff/",
-      "https://github.com/robwolff3"
+      "https://github.com/robwolff3",
+      "https://www.strava.com/athletes/80703513",
+      "https://www.road-results.com/racer/435742",
+      "https://usacycling.sport80.com/pub/athletes/814621/results"
     ]
   }
 }
@@ -121,6 +136,7 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-r
 }
 .profile h1 { margin: 0; font-size: 1.6rem; line-height: 1.2; letter-spacing: -.01em; }
 .tagline { margin: .35rem 0 0; font-size: 1.1rem; font-weight: 500; }
+.where { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; }
 .personal { margin: .9rem 0 0; font-size: .95rem; }
 .personal-label {
   display: block; margin-bottom: .15rem; color: var(--muted);
@@ -179,6 +195,7 @@ section + section { margin-top: 2.5rem; }
 .updates time { display: block; margin-top: .1rem; color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 .updates.kv li { grid-template-columns: 7.5rem 1fr; }
 .updates .key { font-weight: 600; }
+.updates .sep { color: var(--muted); margin: 0 .35rem; }
 .updates b { font-weight: 600; }
 
 @media (max-width: 520px) {
@@ -189,7 +206,7 @@ section + section { margin-top: 2.5rem; }
   .photo { width: 104px; height: 104px; grid-row: 1 / 3; }
   .profile h1 { align-self: end; }
   .tagline { align-self: start; font-size: 1rem; }
-  .personal, .links { grid-column: 1 / -1; }
+  .where, .personal, .links { grid-column: 1 / -1; }
   .components li, .incident-head { flex-direction: column; align-items: flex-start; }
   .status { text-align: left; }
   .updates.kv li { grid-template-columns: 1fr; }
@@ -218,10 +235,11 @@ section + section { margin-top: 2.5rem; }
     <div>
       <h1>Rob Wolff</h1>
       <p class="tagline">Identity and cloud security, <span id="years">15</span> years in.</p>
+      <p class="where">Ann Arbor, Michigan · Races for Ann Arbor Velo Club (AAVC)</p>
       <div class="personal">
         <span class="personal-label" id="outside-h">Outside work</span>
         <ul class="interests" aria-labelledby="outside-h">
-          <li>Track cycling</li>
+          <li>Track cycling at Mad Track Arena, Detroit</li>
           <li>Criterium racing (2026 Michigan state champion)</li>
           <li>Ultra-endurance rides</li>
           <li>Bouldering</li>
@@ -232,6 +250,7 @@ section + section { margin-top: 2.5rem; }
       <ul class="links" aria-label="Contact and profiles">
         <li><a href="https://www.linkedin.com/in/rob-wolff/" rel="me"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect width="16" height="16" rx="2.5" fill="currentColor"/><circle cx="4.6" cy="4.5" r="1.15" style="fill:var(--bg)"/><path d="M3.6 6.4h2v6.1h-2zM7.1 6.4h1.9v.85c.3-.55 1-1 2-1 1.95 0 2.35 1.2 2.35 2.8v3.45h-2V9.4c0-.75-.1-1.55-1.05-1.55-1 0-1.2.7-1.2 1.5v3.15h-2z" style="fill:var(--bg)"/></svg>LinkedIn</a></li>
         <li><a href="https://github.com/robwolff3" rel="me"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
+        <li><a href="https://www.strava.com/athletes/80703513" rel="me"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect width="16" height="16" rx="2.5" fill="currentColor"/><path d="M6.9 2.8L3.6 9.3h2l1.3-2.6 1.3 2.6h2z" style="fill:var(--bg)"/><path d="M10.2 9.3l-1 2-1-2H6.9l2.3 4.4 2.2-4.4z" style="fill:var(--bg)" opacity=".7"/></svg>Strava</a></li>
         <li><a href="mailto:rob@borked.io" rel="me"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1" y="3" width="14" height="10" rx="1.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M1.75 4l6.25 4.75L14.25 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>rob@borked.io</a></li>
       </ul>
     </div>
@@ -275,6 +294,19 @@ section + section { margin-top: 2.5rem; }
 
     <section aria-labelledby="incidents-h">
       <h2 id="incidents-h">Past Incidents</h2>
+
+      <article class="incident" aria-labelledby="inc-champ">
+        <div class="incident-head">
+          <h3 id="inc-champ">2026 Michigan State Criterium Championship</h3>
+          <span class="status s-ok"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-ok"/></svg><span class="label">State Champion</span></span>
+        </div>
+        <ul class="updates kv">
+          <li><span class="key">Event</span><span>DeBaets-DeVos Pro-Am Memorial Bicycle Race</span></li>
+          <li><span class="key">Date</span><span><time datetime="2026-08-30">Sunday, August 30, 2026</time></span></li>
+          <li><span class="key">Results</span><span><a href="https://www.bikereg.com/Results/rr/24999/debaets-devos-pro-am-memorial-bicycle-race">BikeReg</a><span class="sep" aria-hidden="true">·</span><a href="https://results.raceroster.com/v3/events/c34yd7k3xwhnasgj/race/304613">RaceRoster</a><span class="sep" aria-hidden="true">·</span><a href="https://www.road-results.com/race/24999">road-results</a></span></li>
+          <li><span class="key">All Races</span><span><a href="https://www.road-results.com/racer/435742">road-results</a><span class="sep" aria-hidden="true">·</span><a href="https://usacycling.sport80.com/pub/athletes/814621/results">USA Cycling</a></span></li>
+        </ul>
+      </article>
 
       <article class="incident" aria-labelledby="inc-1">
         <div class="incident-head">
