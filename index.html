@@ -195,7 +195,6 @@ section + section { margin-top: 2.5rem; }
 .updates time { display: block; margin-top: .1rem; color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 .updates.kv li { grid-template-columns: 7.5rem 1fr; }
 .updates .key { font-weight: 600; }
-.updates .sep { color: var(--muted); margin: 0 .35rem; }
 .updates b { font-weight: 600; }
 
 @media (max-width: 520px) {
@@ -239,7 +238,7 @@ section + section { margin-top: 2.5rem; }
       <div class="personal">
         <span class="personal-label" id="outside-h">Outside work</span>
         <ul class="interests" aria-labelledby="outside-h">
-          <li>Track cycling at Mad Track Arena, Detroit</li>
+          <li>Track cycling (Mad Track Arena, Detroit)</li>
           <li>Criterium racing (2026 Michigan state champion)</li>
           <li>Ultra-endurance rides</li>
           <li>Bouldering</li>
@@ -295,19 +294,6 @@ section + section { margin-top: 2.5rem; }
     <section aria-labelledby="incidents-h">
       <h2 id="incidents-h">Past Incidents</h2>
 
-      <article class="incident" aria-labelledby="inc-champ">
-        <div class="incident-head">
-          <h3 id="inc-champ">2026 Michigan State Criterium Championship</h3>
-          <span class="status s-ok"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-ok"/></svg><span class="label">State Champion</span></span>
-        </div>
-        <ul class="updates kv">
-          <li><span class="key">Event</span><span>DeBaets-DeVos Pro-Am Memorial Bicycle Race</span></li>
-          <li><span class="key">Date</span><span><time datetime="2026-08-30">Sunday, August 30, 2026</time></span></li>
-          <li><span class="key">Results</span><span><a href="https://www.bikereg.com/Results/rr/24999/debaets-devos-pro-am-memorial-bicycle-race">BikeReg</a><span class="sep" aria-hidden="true">·</span><a href="https://results.raceroster.com/v3/events/c34yd7k3xwhnasgj/race/304613">RaceRoster</a><span class="sep" aria-hidden="true">·</span><a href="https://www.road-results.com/race/24999">road-results</a></span></li>
-          <li><span class="key">All Races</span><span><a href="https://www.road-results.com/racer/435742">road-results</a><span class="sep" aria-hidden="true">·</span><a href="https://usacycling.sport80.com/pub/athletes/814621/results">USA Cycling</a></span></li>
-        </ul>
-      </article>
-
       <article class="incident" aria-labelledby="inc-1">
         <div class="incident-head">
           <h3 id="inc-1">Intermittent Connectivity</h3>
@@ -318,6 +304,19 @@ section + section { margin-top: 2.5rem; }
           <li><p><b>Identified</b> - There’s no way it’s DNS.</p><time datetime="13:10">13:10</time></li>
           <li><p><b>Resolved</b> - It was DNS.</p><time datetime="14:32">14:32</time></li>
         </ol>
+      </article>
+
+      <article class="incident" aria-labelledby="inc-champ">
+        <div class="incident-head">
+          <h3 id="inc-champ">2026 Michigan State Criterium Championship</h3>
+          <span class="status s-ok"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-ok"/></svg><span class="label">State Champion</span></span>
+        </div>
+        <ul class="updates kv">
+          <li><span class="key">Event</span><span>DeBaets-DeVos Pro-Am Memorial Bicycle Race</span></li>
+          <li><span class="key">Date</span><span><time datetime="2026-08-30">Sunday, August 30, 2026</time></span></li>
+          <li><span class="key">Results</span><span><a href="https://www.bikereg.com/Results/rr/24999/debaets-devos-pro-am-memorial-bicycle-race">BikeReg</a></span></li>
+          <li><span class="key">All Races</span><span><a href="https://usacycling.sport80.com/pub/athletes/814621/results">USA Cycling</a></span></li>
+        </ul>
       </article>
 
       <article class="incident" aria-labelledby="inc-2">
