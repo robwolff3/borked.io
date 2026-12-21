@@ -192,9 +192,11 @@ section + section { margin-top: 2.5rem; }
 .updates li { padding: .6rem 0; border-top: 1px solid var(--border); }
 .updates p { margin: 0; }
 .updates.kv li { display: grid; gap: .15rem .75rem; }
-.updates time { display: block; margin-top: .1rem; color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
+.updates time, .updates .when { display: block; margin-top: .1rem; color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 .updates.kv li { grid-template-columns: 7.5rem 1fr; }
 .updates .key { font-weight: 600; }
+.incident-links { margin: .6rem 0 0; padding-top: .6rem; border-top: 1px solid var(--border); font-size: .93rem; }
+.incident-links .sep { color: var(--muted); margin: 0 .5rem; }
 .updates b { font-weight: 600; }
 
 @media (max-width: 520px) {
@@ -311,12 +313,13 @@ section + section { margin-top: 2.5rem; }
           <h3 id="inc-champ">2026 Michigan State Criterium Championship</h3>
           <span class="status s-ok"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-ok"/></svg><span class="label">State Champion</span></span>
         </div>
-        <ul class="updates kv">
-          <li><span class="key">Event</span><span>DeBaets-DeVos Pro-Am Memorial Bicycle Race</span></li>
-          <li><span class="key">Date</span><span><time datetime="2026-08-30">Sunday, August 30, 2026</time></span></li>
-          <li><span class="key">Results</span><span><a href="https://www.bikereg.com/Results/rr/24999/debaets-devos-pro-am-memorial-bicycle-race">BikeReg</a></span></li>
-          <li><span class="key">All Races</span><span><a href="https://usacycling.sport80.com/pub/athletes/814621/results">USA Cycling</a></span></li>
-        </ul>
+        <ol class="updates">
+          <li><p><b>Investigating</b> - Pouring rain at the DeBaets-DeVos Pro-Am Memorial Bicycle Race. Tight course, tight turns.</p><time datetime="2026-08-30">Sunday, August 30, 2026</time></li>
+          <li><p><b>Monitoring</b> - Half the field still together at the front. Running in low-power mode.</p><span class="when">Mid-race</span></li>
+          <li><p><b>Identified</b> - Pulled out and opened the sprint before the last tight turns.</p><span class="when">½ lap to go</span></li>
+          <li><p><b>Resolved</b> - State champion. Sprint started on time, for once.</p><span class="when">Finish</span></li>
+        </ol>
+        <p class="incident-links"><a href="https://www.bikereg.com/Results/rr/24999/debaets-devos-pro-am-memorial-bicycle-race">Results</a><span class="sep" aria-hidden="true">·</span><a href="https://usacycling.sport80.com/pub/athletes/814621/results">All races (USA Cycling)</a></p>
       </article>
 
       <article class="incident" aria-labelledby="inc-2">
