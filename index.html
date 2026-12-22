@@ -188,7 +188,8 @@ section + section { margin-top: 2.5rem; }
 .bars .low { fill: var(--warn); }
 .bars .down { fill: var(--down); }
 .bars rect:hover { opacity: .65; }
-.bars-axis { display: flex; flex: 0 0 100%; width: 100%; justify-content: space-between; color: var(--muted); font-size: .8rem; }
+.bars-axis { position: relative; flex: 0 0 100%; width: 100%; height: 1.2rem; color: var(--muted); font-size: .8rem; }
+.bars-axis span { position: absolute; top: 0; }
 
 /* Incidents */
 .incident {
@@ -218,6 +219,9 @@ section + section { margin-top: 2.5rem; }
   .components li, .incident-head { flex-direction: column; align-items: flex-start; }
   .status { text-align: left; }
   .bars, .bars-axis { flex: none; }
+}
+@media (max-width: 480px) {
+  .bars-axis span:nth-child(even) { display: none; }
 }
 @media print {
   body { background: #fff; color: #000; }
@@ -343,7 +347,7 @@ section + section { margin-top: 2.5rem; }
             <rect class="low" x="500" width="7" height="34" rx="1.5"><title>Week of Dec 7, 2026: 44 mi</title></rect>
             <rect class="up" x="510" width="7" height="34" rx="1.5"><title>Week of Dec 14, 2026: 51 mi</title></rect>
           </svg>
-          <span class="bars-axis" aria-hidden="true"><span>12 months ago</span><span>Last week</span></span>
+          <span class="bars-axis" aria-hidden="true"><span style="left:3.87%">Jan</span><span style="left:11.61%">Feb</span><span style="left:19.34%">Mar</span><span style="left:29.01%">Apr</span><span style="left:36.75%">May</span><span style="left:44.49%">Jun</span><span style="left:54.16%">Jul</span><span style="left:61.90%">Aug</span><span style="left:71.57%">Sep</span><span style="left:79.30%">Oct</span><span style="left:87.04%">Nov</span><span style="right:0">Dec</span></span>
           <!-- bike-uptime:end -->
         </li>
         <li>
