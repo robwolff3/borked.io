@@ -132,18 +132,24 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-r
 .wrap { max-width: 760px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
 
 /* Header */
-.profile { display: flex; gap: 1.5rem; align-items: center; margin-bottom: 2rem; }
+.profile { display: flex; gap: 1.5rem; align-items: center; margin-bottom: 1.5rem; }
 .photo {
   flex: none; width: 160px; height: 160px; border-radius: 50%;
   border: 1px solid var(--border); background: var(--surface); object-fit: cover;
 }
 .profile h1 { margin: 0; font-size: 1.6rem; line-height: 1.2; letter-spacing: -.01em; }
 .tagline { margin: .35rem 0 0; font-size: 1.1rem; font-weight: 500; }
+.field { margin: .1rem 0 0; }
 .where { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; }
-.personal { margin: .9rem 0 0; font-size: .95rem; }
-.personal-label {
-  display: block; margin-bottom: .15rem; color: var(--muted);
+.about { display: grid; gap: 1.1rem; margin-bottom: 2rem; font-size: .95rem; }
+.about-label {
+  display: block; margin-bottom: .35rem; color: var(--muted);
   font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+}
+.skills { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.skills li {
+  padding: .15rem .7rem; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 1rem; font-size: .9rem; font-weight: 500;
 }
 .interests { display: flex; flex-wrap: wrap; gap: .1rem 0; margin: 0; padding: 0; list-style: none; }
 .interests li:not(:last-child)::after { content: "·"; margin: 0 .5rem; color: var(--muted); }
@@ -210,13 +216,16 @@ section + section { margin-top: 2.5rem; }
 
 @media (max-width: 520px) {
   .wrap { padding-top: 1.5rem; }
-  /* Photo beside name and tagline; interests and links go full width below. */
-  .profile { display: grid; grid-template-columns: auto 1fr; gap: 0 1rem; }
+  /* Photo beside name, title and location; links go full width below. */
+  .profile { display: grid; grid-template-columns: auto 1fr; grid-template-rows: 1fr repeat(2, auto) 1fr; gap: 0 1rem; }
   .profile > div { display: contents; }
-  .photo { width: 104px; height: 104px; grid-row: 1 / 3; }
+  .photo { width: 104px; height: 104px; grid-row: 1 / 5; }
+  .profile h1, .tagline, .field, .where { grid-column: 2; }
   .profile h1 { align-self: end; }
-  .tagline { align-self: start; font-size: 1rem; }
-  .where, .personal, .links { grid-column: 1 / -1; }
+  .tagline { font-size: 1rem; }
+  .field { font-size: .95rem; }
+  .where { align-self: start; }
+  .links { grid-column: 1 / -1; }
   .components li, .incident-head { flex-direction: column; align-items: flex-start; }
   .status { text-align: left; }
   .bars, .bars-axis { flex: none; }
@@ -247,20 +256,9 @@ section + section { margin-top: 2.5rem; }
     <img class="photo" src="/assets/photo.jpg" width="160" height="160" alt="Rob Wolff holding his dog, Oliver">
     <div>
       <h1>Rob Wolff</h1>
-      <p class="tagline">Customer Success Engineer. Identity (IAM) and cloud security, <span id="years">15</span> years in.</p>
-      <p class="where">Identity governance (IGA) · Non-human identities · Least privilege · AI agent discovery and access controls</p>
-      <p class="where">Ann Arbor, Michigan · Races for Ann Arbor Velo Club (AAVC)</p>
-      <div class="personal">
-        <span class="personal-label" id="outside-h">Outside work</span>
-        <ul class="interests" aria-labelledby="outside-h">
-          <li>Track cycling (Mad Track Arena, Detroit)</li>
-          <li>Criterium racing (2026 Michigan state champion)</li>
-          <li>Ultra-endurance rides</li>
-          <li>Bouldering (rock climbing)</li>
-          <li>Single-track dirt biking</li>
-          <li>Building things</li>
-        </ul>
-      </div>
+      <p class="tagline">Customer Success Engineer</p>
+      <p class="field">Identity (IAM) and cloud security, <span id="years">15</span> years in.</p>
+      <p class="where">Ann Arbor, Michigan</p>
       <ul class="links" aria-label="Contact and profiles">
         <li><a href="https://www.linkedin.com/in/rob-wolff/" rel="me"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect width="16" height="16" rx="2.5" fill="currentColor"/><circle cx="4.6" cy="4.5" r="1.15" style="fill:var(--bg)"/><path d="M3.6 6.4h2v6.1h-2zM7.1 6.4h1.9v.85c.3-.55 1-1 2-1 1.95 0 2.35 1.2 2.35 2.8v3.45h-2V9.4c0-.75-.1-1.55-1.05-1.55-1 0-1.2.7-1.2 1.5v3.15h-2z" style="fill:var(--bg)"/></svg>LinkedIn</a></li>
         <li><a href="https://github.com/robwolff3" rel="me"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
@@ -269,6 +267,30 @@ section + section { margin-top: 2.5rem; }
       </ul>
     </div>
   </header>
+
+  <div class="about">
+    <div>
+      <span class="about-label" id="work-h">At work</span>
+      <ul class="skills" aria-labelledby="work-h">
+        <li>Identity governance (IGA)</li>
+        <li>Non-human identities</li>
+        <li>Least privilege</li>
+        <li>AI agent discovery &amp; control</li>
+      </ul>
+    </div>
+    <div>
+      <span class="about-label" id="outside-h">Outside work</span>
+      <ul class="interests" aria-labelledby="outside-h">
+        <li>Racing for Ann Arbor Velo Club (AAVC)</li>
+        <li>Track cycling (Mad Track Arena, Detroit)</li>
+        <li>Criterium racing (2026 Michigan state champion)</li>
+        <li>Ultra-endurance rides</li>
+        <li>Bouldering (rock climbing)</li>
+        <li>Single-track dirt biking</li>
+        <li>Building things</li>
+      </ul>
+    </div>
+  </div>
 
   <main id="main">
     <p class="banner">
