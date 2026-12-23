@@ -141,15 +141,16 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-r
 .tagline { margin: .35rem 0 0; font-size: 1.1rem; font-weight: 500; }
 .field { margin: .1rem 0 0; }
 .where { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; }
-.about { display: grid; gap: 1.1rem; margin-bottom: 2rem; font-size: .95rem; }
+.about { display: grid; gap: .6rem; margin-bottom: 2rem; font-size: .95rem; }
+.about > div { display: flex; align-items: baseline; gap: .3rem .75rem; }
 .about-label {
-  display: block; margin-bottom: .35rem; color: var(--muted);
+  flex: 0 0 4.25rem; color: var(--muted);
   font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
 }
-.skills, .interests { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.skills, .interests { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0; padding: 0; list-style: none; }
 .skills li, .interests li {
-  padding: .15rem .7rem; border: 1px solid var(--border);
-  border-radius: 1rem; font-size: .9rem;
+  padding: .15rem .55rem; border: 1px solid var(--border);
+  border-radius: 1rem; font-size: .85rem;
 }
 .skills li { background: var(--surface); font-weight: 500; }
 .interests li { border-color: color-mix(in srgb, var(--muted) 45%, transparent); }
@@ -228,6 +229,10 @@ section + section { margin-top: 2.5rem; }
   .field { font-size: .95rem; }
   .where { align-self: start; }
   .links { grid-column: 1 / -1; }
+  /* Tags start beside their heading and wrap under it. */
+  .about > div { flex-wrap: wrap; gap: .3rem; }
+  .about-label { flex: none; margin-right: .2rem; }
+  .skills, .interests { display: contents; }
   .banner { padding: .9rem 1rem; font-size: 1rem; }
   .components li, .incident-head { flex-direction: column; align-items: flex-start; }
   .status { display: block; text-align: left; }
@@ -277,8 +282,8 @@ section + section { margin-top: 2.5rem; }
       <span class="about-label" id="work-h">At work</span>
       <ul class="skills" aria-labelledby="work-h">
         <li>Identity governance (IGA)</li>
-        <li>Non-human identities</li>
         <li>Least privilege</li>
+        <li>Non-human identities</li>
         <li>AI agent discovery &amp; control</li>
       </ul>
     </div>
@@ -291,7 +296,7 @@ section + section { margin-top: 2.5rem; }
       </ul>
     </div>
     <div>
-      <span class="about-label" id="hobbies-h">Other hobbies</span>
+      <span class="about-label" id="hobbies-h">Hobbies</span>
       <ul class="interests" aria-labelledby="hobbies-h">
         <li>Rock climbing</li>
         <li>Single-track dirt biking</li>
