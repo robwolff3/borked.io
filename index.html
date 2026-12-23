@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-3AFOtQmk7EAItcOhHB7RXLsyEu27Eo9XnqTjxW2I8/8='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-MWvs9Lf+bbVaWrP59qeyDRHLb5MzGbF3h9dgvjnFKj0='; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Rob Wolff · Customer Success Engineer, Identity and Cloud Security · Ann Arbor, MI</title>
 <meta name="description" content="Rob Wolff, Customer Success Engineer in identity governance (IGA), AI agent and cloud security. Ann Arbor, Michigan. 2026 State Criterium Champion, AAVC.">
@@ -214,6 +214,8 @@ section + section { margin-top: 2.5rem; }
 .incident-links .sep { color: var(--muted); margin: 0 .5rem; }
 .updates b { font-weight: 600; }
 
+.footer { margin-top: 2.5rem; color: var(--muted); font-size: .85rem; text-align: center; }
+
 @media (max-width: 520px) {
   .wrap { padding-top: 1.5rem; }
   /* Photo beside name, title and location; links go full width below. */
@@ -421,7 +423,7 @@ section + section { margin-top: 2.5rem; }
 
       <article class="incident" aria-labelledby="inc-2">
         <div class="incident-head">
-          <h3 id="inc-2">Bouldering: Repeated Failure on the Same Problem</h3>
+          <h3 id="inc-2">Bouldering at Planet Rock: Repeated Failure on the Same Problem</h3>
           <span class="status s-ok"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-ok"/></svg><span class="label">Resolved</span></span>
         </div>
         <ol class="updates">
@@ -446,7 +448,9 @@ section + section { margin-top: 2.5rem; }
     </section>
   </main>
 
+  <footer class="footer">© <span id="copyright-year">2026</span> Rob Wolff</footer>
+
 </div>
-<script>document.getElementById('years').textContent=new Date().getFullYear()-2011;</script>
+<script>var y=new Date().getFullYear();document.getElementById('years').textContent=y-2011;document.getElementById('copyright-year').textContent=y;</script>
 </body>
 </html>
