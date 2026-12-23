@@ -78,6 +78,7 @@
   --bg: #e9edf2;
   --tint: #cdebd7;
   --surface: #ffffff;
+  --tag: #ffffff;
   --border: #d3d9e0;
   --text: #1b1f24;
   --muted: #57606a;
@@ -99,6 +100,7 @@
     --bg: #0d1117;
     --tint: #12301f;
     --surface: #161b22;
+    --tag: #2a323c;
     --border: #30363d;
     --text: #e6edf3;
     --muted: #9198a1;
@@ -149,11 +151,10 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-r
 }
 .skills, .interests { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0; padding: 0; list-style: none; }
 .skills li, .interests li {
-  padding: .15rem .55rem; border: 1px solid var(--border);
+  padding: .15rem .55rem; border: 1px solid color-mix(in srgb, var(--muted) 45%, transparent);
   border-radius: 1rem; font-size: .85rem;
 }
-.skills li { background: var(--surface); font-weight: 500; }
-.interests li { border-color: color-mix(in srgb, var(--muted) 45%, transparent); }
+.skills li { background: var(--tag); font-weight: 500; }
 .links { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin: 1rem 0 0; padding: 0; list-style: none; font-size: .95rem; }
 .links a { display: inline-flex; align-items: center; gap: .4rem; }
 .links svg { flex: none; }
@@ -300,7 +301,17 @@ section + section { margin-top: 2.5rem; }
       <ul class="interests" aria-labelledby="hobbies-h">
         <li>Rock climbing</li>
         <li>Single-track dirt biking</li>
-        <li>Building things</li>
+      </ul>
+    </div>
+    <div>
+      <span class="about-label" id="building-h">Building</span>
+      <ul class="interests" aria-labelledby="building-h">
+        <li>My house (as GC)</li>
+        <li>1968 truck</li>
+        <li>Solar &amp; batteries</li>
+        <li>Homelab</li>
+        <li>ESP32s</li>
+        <li>Woodworking</li>
       </ul>
     </div>
   </div>
@@ -390,6 +401,10 @@ section + section { margin-top: 2.5rem; }
         <li>
           <span class="component">Lap Time at Mad Track Arena, Detroit</span>
           <span class="status s-partial"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-partial"/></svg><span class="label">High Latency.</span> <span class="note">Started sprint too early.</span></span>
+        </li>
+        <li>
+          <span class="component">1968 International Harvester 1100C</span>
+          <span class="status s-warn"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-warn"/></svg><span class="label">End of Support.</span> <span class="note">Vendor gone since 1986.</span></span>
         </li>
         <li>
           <span class="component">Oliver</span>
