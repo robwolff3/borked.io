@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-3AFOtQmk7EAItcOhHB7RXLsyEu27Eo9XnqTjxW2I8/8='; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Rob Wolff · Customer Success Engineer, Identity and Cloud Security · Ann Arbor, MI</title>
-<meta name="description" content="Rob Wolff: Customer Success Engineer in identity governance (IGA), AI agent security and cloud security, Ann Arbor, Michigan. Track and criterium racer for Ann Arbor Velo Club (AAVC) and 2026 Michigan State Criterium Champion.">
+<meta name="description" content="Rob Wolff, Customer Success Engineer in identity governance (IGA), AI agent and cloud security. Ann Arbor, Michigan. 2026 State Criterium Champion, AAVC.">
 <meta name="author" content="Rob Wolff">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://borked.io/">
@@ -20,7 +20,7 @@
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="borked.io">
 <meta property="og:title" content="Rob Wolff · Customer Success Engineer, Identity and Cloud Security · Ann Arbor, MI">
-<meta property="og:description" content="Identity and cloud security. All Systems Operational.">
+<meta property="og:description" content="Identity governance, AI agent security and cloud security. All Systems Operational.">
 <meta property="og:url" content="https://borked.io/">
 <meta property="og:image" content="https://borked.io/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -31,7 +31,7 @@
 <meta property="profile:last_name" content="Wolff">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rob Wolff · Customer Success Engineer, Identity and Cloud Security · Ann Arbor, MI">
-<meta name="twitter:description" content="Identity and cloud security. All Systems Operational.">
+<meta name="twitter:description" content="Identity governance, AI agent security and cloud security. All Systems Operational.">
 <meta name="twitter:image" content="https://borked.io/og-image.png">
 <meta name="twitter:image:alt" content="borked.io: All Systems Operational">
 
@@ -146,13 +146,13 @@ a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-r
   display: block; margin-bottom: .35rem; color: var(--muted);
   font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
 }
-.skills { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
-.skills li {
-  padding: .15rem .7rem; background: var(--surface); border: 1px solid var(--border);
-  border-radius: 1rem; font-size: .9rem; font-weight: 500;
+.skills, .interests { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.skills li, .interests li {
+  padding: .15rem .7rem; border: 1px solid var(--border);
+  border-radius: 1rem; font-size: .9rem;
 }
-.interests { display: flex; flex-wrap: wrap; gap: .1rem 0; margin: 0; padding: 0; list-style: none; }
-.interests li:not(:last-child)::after { content: "·"; margin: 0 .5rem; color: var(--muted); }
+.skills li { background: var(--surface); font-weight: 500; }
+.interests li { border-color: color-mix(in srgb, var(--muted) 45%, transparent); }
 .links { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin: 1rem 0 0; padding: 0; list-style: none; font-size: .95rem; }
 .links a { display: inline-flex; align-items: center; gap: .4rem; }
 .links svg { flex: none; }
@@ -226,8 +226,10 @@ section + section { margin-top: 2.5rem; }
   .field { font-size: .95rem; }
   .where { align-self: start; }
   .links { grid-column: 1 / -1; }
+  .banner { padding: .9rem 1rem; font-size: 1rem; }
   .components li, .incident-head { flex-direction: column; align-items: flex-start; }
-  .status { text-align: left; }
+  .status { display: block; text-align: left; }
+  .status svg { margin-right: .4rem; vertical-align: -.15em; }
   .bars, .bars-axis { flex: none; }
 }
 @media (max-width: 480px) {
@@ -281,13 +283,12 @@ section + section { margin-top: 2.5rem; }
     <div>
       <span class="about-label" id="outside-h">Outside work</span>
       <ul class="interests" aria-labelledby="outside-h">
-        <li>Racing for Ann Arbor Velo Club (AAVC)</li>
-        <li>Track cycling (Mad Track Arena, Detroit)</li>
-        <li>Criterium racing (2026 Michigan state champion)</li>
-        <li>Ultra-endurance rides</li>
-        <li>Bouldering (rock climbing)</li>
-        <li>Single-track dirt biking</li>
+        <li>Track and criterium racing</li>
+        <li>Rock climbing</li>
+        <li>Ann Arbor Velo Club (AAVC)</li>
         <li>Building things</li>
+        <li>Ultra-endurance rides</li>
+        <li>Single-track dirt biking</li>
       </ul>
     </div>
   </div>
@@ -301,18 +302,6 @@ section + section { margin-top: 2.5rem; }
     <section aria-labelledby="components-h">
       <h2 id="components-h">Current Status</h2>
       <ul class="components">
-        <li>
-          <span class="component">Troubleshooting</span>
-          <span class="status s-ok"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-ok"/></svg><span class="label">Operational</span></span>
-        </li>
-        <li>
-          <span class="component">“Quick Question” Queue</span>
-          <span class="status s-warn"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-warn"/></svg><span class="label">High Volume.</span> <span class="note">None of them are quick.</span></span>
-        </li>
-        <li>
-          <span class="component">Espresso Shots</span>
-          <span class="status s-warn"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-warn"/></svg><span class="label">Rate Limited.</span> <span class="note">Daily quota exceeded.</span></span>
-        </li>
         <li>
           <span class="component">Bike Uptime</span>
           <!-- bike-uptime:start (generated weekly, do not edit by hand) -->
@@ -375,7 +364,19 @@ section + section { margin-top: 2.5rem; }
           <!-- bike-uptime:end -->
         </li>
         <li>
-          <span class="component">Track Lap Time</span>
+          <span class="component">“Quick Question” Queue</span>
+          <span class="status s-warn"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-warn"/></svg><span class="label">High Volume.</span> <span class="note">None of them are quick.</span></span>
+        </li>
+        <li>
+          <span class="component">AI Agents</span>
+          <span class="status s-partial"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-partial"/></svg><span class="label">Under Investigation.</span> <span class="note">Found three more. Nobody knows who owns them.</span></span>
+        </li>
+        <li>
+          <span class="component">Espresso Shots</span>
+          <span class="status s-warn"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-warn"/></svg><span class="label">Rate Limited.</span> <span class="note">Daily quota exceeded.</span></span>
+        </li>
+        <li>
+          <span class="component">Lap Time at Mad Track Arena, Detroit</span>
           <span class="status s-partial"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-partial"/></svg><span class="label">High Latency.</span> <span class="note">Started sprint too early.</span></span>
         </li>
         <li>
