@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-MWvs9Lf+bbVaWrP59qeyDRHLb5MzGbF3h9dgvjnFKj0='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-yVAv5QHqmt8Lcyffk3VOZvXSpQeoPgvLK4+3vbgVLbc='; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Rob Wolff · Customer Success Engineer, Identity and Cloud Security · Ann Arbor, MI</title>
 <meta name="description" content="Rob Wolff, Customer Success Engineer in identity governance (IGA), AI agent and cloud security. Ann Arbor, Michigan. 2026 State Criterium Champion, AAVC.">
@@ -444,14 +444,14 @@ section + section { margin-top: 2.5rem; }
       <article class="incident" aria-labelledby="inc-truck">
         <div class="incident-head">
           <h3 id="inc-truck">1968 International Harvester 1100C: End of Support</h3>
-          <span class="status s-ok"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-ok"/></svg><span class="label">Back in Production</span></span>
+          <span class="status s-ok"><svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-ok"/></svg><span class="label">Uptime: <span id="truck-years">58</span> Years</span></span>
         </div>
         <ol class="updates">
           <li><p><b>Deployed</b> - Truck enters production.</p><time datetime="1968">1968</time></li>
-          <li><p><b>Investigating</b> - Vendor no longer exists.</p><time datetime="1986">1986</time></li>
+          <li><p><b>Investigating</b> - Vendor ran out of runway.</p><time datetime="1986">1986</time></li>
           <li><p><b>Identified</b> - Root cause: everything. Rebuilding everything.</p><span class="when">Weekend 1</span></li>
           <li><p><b>Update</b> - Unexpected setback. Cast-iron engine weighs 800 lb. Need to buy an even bigger engine stand.</p><span class="when">Engine day</span></li>
-          <li><p><b>Resolved</b> - Legacy hardware back in production, towing a modern 25 ft Airstream. No migration planned.</p><span class="when">A year of weekends later</span></li>
+          <li><p><b>Resolved</b> - Now a load-bearing legacy system, towing a modern 25 ft Airstream. Pen test inconclusive: attacker couldn’t drive stick.</p><span class="when">A year of weekends later</span></li>
         </ol>
       </article>
 
@@ -485,6 +485,6 @@ section + section { margin-top: 2.5rem; }
   <footer class="footer">© <span id="copyright-year">2026</span> Rob Wolff</footer>
 
 </div>
-<script>var y=new Date().getFullYear();document.getElementById('years').textContent=y-2011;document.getElementById('copyright-year').textContent=y;</script>
+<script>var y=new Date().getFullYear();document.getElementById('years').textContent=y-2011;document.getElementById('copyright-year').textContent=y;document.getElementById('truck-years').textContent=y-1968;</script>
 </body>
 </html>
